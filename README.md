@@ -18,7 +18,6 @@ PostgreSQL
 Java
 
   Frontend:
-
 HTML
 CSS
 JavaScript
