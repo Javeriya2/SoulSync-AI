@@ -1,2 +1,25 @@
-# SoulSync-AI
-SoulSync is an intelligent, personalized AI application designed to understand your emotions, learn your patterns, and provide emotional support whenever you need it. More than just a chatbot—it's a tool that grows with you, adapts to your emotional landscape, and becomes uniquely attuned to who you are.
+# SoulSync
+Your Personal AI Emotional Companion
+
+# About
+SoulSync is a personalized AI application designed to understand your emotions, learn your patterns, and provide emotional support.
+
+# Features
+
+🎤 Voice recording
+📊 Emotion tracking
+💬 Personal conversation history
+🧠 Emotional pattern learning
+
+# Tech Stack
+  Backend:
+Spring Boot
+PostgreSQL
+Java
+
+  Frontend:
+
+HTML
+CSS
+JavaScript
+
